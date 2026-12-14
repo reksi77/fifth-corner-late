@@ -1,5 +1,7 @@
+// SPDX-License-Identifier: MIT
 // One late excuse, written exactly as judged: a stranger, a fitted
-// sheet, and a fifth corner that refused to be folded away.
+// sheet, and a fifth corner that refused to be folded away. The joke
+// lands in the final clause, so nothing after it explains the sheet.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
